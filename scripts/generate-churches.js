@@ -294,14 +294,14 @@ const html = `  <div data-include="../include/header.html"></div>
       <div data-include="../include/sidebar_organization.html"></div>
       <section class="content">
         <div class="churches-page">
-        <!-- 제34회기 (2026년 4월 14일 기준) -->
+        <!-- 제34회기 (2026년 10월 13일 기준) -->
 
         <div class="churches-toolbar">
           <div class="churches-view-toggle" role="tablist" aria-label="목록 보기 방식">
             <button type="button" class="on" data-churches-view="member" role="tab" aria-selected="true">회원별</button>
             <button type="button" data-churches-view="church" role="tab" aria-selected="false">교회별</button>
           </div>
-          <p class="churches-term-label">제34회기 (2026년 4월 14일 기준)</p>
+          <p class="churches-term-label">제34회기 (2026년 10월 13일 기준)</p>
         </div>
 
         <div class="tab-wrap churches-tab-wrap">

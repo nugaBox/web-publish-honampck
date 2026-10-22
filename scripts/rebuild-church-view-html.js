@@ -274,7 +274,7 @@ function renderChurchView(panelMemberHtml) {
                 <div class="church-list-section-head">
                   <h3 class="member-section-title">소속 교회 <span class="member-section-cnt"></span></h3>
                   <div class="church-list-section-meta">
-                    <p class="churches-list-meta-line">제34회기 (2026년 4월 14일 기준) / 교회명(가나다) 순서입니다</p>
+                    <p class="churches-list-meta-line">제34회기 (2026년 10월 13일 기준) / 교회명(가나다) 순서입니다</p>
                   </div>
                 </div>
                 <p class="member-empty">해당 회원이 없습니다.</p>
@@ -288,7 +288,7 @@ function renderChurchView(panelMemberHtml) {
                 <div class="church-list-section-head">
                   <h3 class="member-section-title">소속 교회 <span class="member-section-cnt"></span></h3>
                   <div class="church-list-section-meta">
-                    <p class="churches-list-meta-line">제34회기 (2026년 4월 14일 기준) / 교회명(가나다) 순서입니다</p>
+                    <p class="churches-list-meta-line">제34회기 (2026년 10월 13일 기준) / 교회명(가나다) 순서입니다</p>
                   </div>
                 </div>
                 <div class="church-mob-list">
@@ -375,13 +375,13 @@ html = html.replace(
 
 html = html.replace(
   /<p class="churches-sort-hint">교회명\(가나다\) 순서입니다<\/p>\s*<p class="churches-mobile-detail-hint">[^<]*<\/p>/,
-  `<p class="churches-mobile-detail-hint"><i class="fa-regular fa-circle-info" aria-hidden="true"></i><span class="churches-mobile-detail-hint__text"><span class="churches-mobile-detail-hint__detail">각 항목을 눌러 상세 정보를 확인할 수 있습니다.</span><span class="churches-mobile-detail-hint__term">제34회기 (2026년 4월 14일 기준)</span><span class="churches-mobile-detail-hint__sort churches-mobile-detail-hint__sort--member">교역자 임직/전입일 순서입니다</span><span class="churches-mobile-detail-hint__sort churches-mobile-detail-hint__sort--church">교회명(가나다) 순서입니다</span></span></p>`
+  `<p class="churches-mobile-detail-hint"><i class="fa-regular fa-circle-info" aria-hidden="true"></i><span class="churches-mobile-detail-hint__text"><span class="churches-mobile-detail-hint__detail">각 항목을 눌러 상세 정보를 확인할 수 있습니다.</span><span class="churches-mobile-detail-hint__term">제34회기 (2026년 10월 13일 기준)</span><span class="churches-mobile-detail-hint__sort churches-mobile-detail-hint__sort--member">교역자 임직/전입일 순서입니다</span><span class="churches-mobile-detail-hint__sort churches-mobile-detail-hint__sort--church">교회명(가나다) 순서입니다</span></span></p>`
 );
 
 if (!html.includes('churches-mobile-detail-hint__term')) {
   html = html.replace(
     /<p class="churches-sort-hint">교회명\(가나다\) 순서입니다<\/p>/,
-    `<p class="churches-mobile-detail-hint"><i class="fa-regular fa-circle-info" aria-hidden="true"></i><span class="churches-mobile-detail-hint__text"><span class="churches-mobile-detail-hint__detail">각 항목을 눌러 상세 정보를 확인할 수 있습니다.</span><span class="churches-mobile-detail-hint__term">제34회기 (2026년 4월 14일 기준)</span><span class="churches-mobile-detail-hint__sort churches-mobile-detail-hint__sort--member">교역자 임직/전입일 순서입니다</span><span class="churches-mobile-detail-hint__sort churches-mobile-detail-hint__sort--church">교회명(가나다) 순서입니다</span></span></p>`
+    `<p class="churches-mobile-detail-hint"><i class="fa-regular fa-circle-info" aria-hidden="true"></i><span class="churches-mobile-detail-hint__text"><span class="churches-mobile-detail-hint__detail">각 항목을 눌러 상세 정보를 확인할 수 있습니다.</span><span class="churches-mobile-detail-hint__term">제34회기 (2026년 10월 13일 기준)</span><span class="churches-mobile-detail-hint__sort churches-mobile-detail-hint__sort--member">교역자 임직/전입일 순서입니다</span><span class="churches-mobile-detail-hint__sort churches-mobile-detail-hint__sort--church">교회명(가나다) 순서입니다</span></span></p>`
   );
 }
 
